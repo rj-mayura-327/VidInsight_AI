@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+youtube-transcript-api
+langchain
+langchain-core
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+fpdf2
+requests
